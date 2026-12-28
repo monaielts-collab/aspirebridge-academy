@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tutors>
+  <!--
+    AspireBridge Academy — Mentors Catalogue
+    <exams> should use comma-separated categories matching tracks.xml:
+    IELTS, CELPIP, TOEFL, GATE, Other.
+    Use relative paths under assets/ for <avatar>.
+  -->
+  <tutor id="kavita-deshmukh" founder="true">
+    <name>Kavita Deshmukh</name>
+    <role>Founder &amp; Principal Mentor</role>
+    <exams>IELTS, CELPIP</exams>
+    <qualification>Certified IELTS Master Trainer · M.A. English Linguistics</qualification>
+    <experience>20 years overall · 10 years specialised exam coaching</experience>
+    <bio>Kavita founded AspireBridge Academy to replace crowded lecture halls with structured, feedback-driven mentoring. As a certified IELTS Master Trainer, she specialises in writing script diagnostics, calm speaking-test confidence, and realistic study pacing for international learners.</bio>
+    <specialties>IELTS Writing Band Descriptors, Speaking Fluency, Academic Diagnostic Planning</specialties>
+    <avatar>assets/mentor_kavita.jpg</avatar>
+    <instagram>https://instagram.com/aspirebridgeacademy</instagram>
+  </tutor>
+
+  <tutor id="rohan-kulkarni">
+    <name>Rohan Kulkarni</name>
+    <role>Lead CELPIP &amp; Workplace English Mentor</role>
+    <exams>CELPIP, IELTS</exams>
+    <qualification>TESOL Certified · CELPIP Instructional Specialist</qualification>
+    <experience>11 years communication &amp; PR-exam coaching</experience>
+    <bio>Rohan guides working professionals preparing for Canadian permanent residency and citizenship pathways. His classes focus on everyday Canadian English tone, concise email writing, and time-disciplined speaking responses without rehearsed scripts.</bio>
+    <specialties>CELPIP Task 1–2 Emails, Speaking Pacing, CLB 9 Rubric Alignment</specialties>
+    <avatar>assets/mentor_rohan.jpg</avatar>
+    <instagram>https://instagram.com/aspirebridgeacademy</instagram>
+  </tutor>
+
+  <tutor id="meera-nair">
+    <name>Meera Nair</name>
+    <role>TOEFL iBT &amp; Academic Skills Mentor</role>
+    <exams>TOEFL, IELTS</exams>
+    <qualification>M.Ed. Curriculum Design · ETS Propell Trained Educator</qualification>
+    <experience>8 years university-admissions test preparation</experience>
+    <bio>Meera helps undergraduate and graduate applicants master the integrated nature of TOEFL iBT. Learners appreciate her structured note-taking templates for dense academic lectures and crisp feedback on Academic Discussion responses.</bio>
+    <specialties>Integrated Synthesis, Lecture Note-Taking, Academic Discussion Writing</specialties>
+    <avatar>assets/mentor_meera.jpg</avatar>
+    <instagram>https://instagram.com/aspirebridgeacademy</instagram>
+  </tutor>
+
+  <tutor id="arjun-subramanian">
+    <name>Dr. Arjun Subramanian</name>
+    <role>Principal GATE (CS / EC) Mentor</role>
+    <exams>GATE</exams>
+    <qualification>Ph.D. Signal Processing &amp; Systems · M.Tech (IIT Madras Alumnus)</qualification>
+    <experience>14 years engineering instruction &amp; competitive exam mentoring</experience>
+    <bio>Arjun brings calm analytical clarity to complex CS and EC syllabi. Rather than rote formula memorisation, his sessions emphasise concept derivation, previous-year question patterns, numerical accuracy, and disciplined error logging.</bio>
+    <specialties>Algorithms, Signals &amp; Systems, Networks, General Aptitude Strategy</specialties>
+    <avatar>assets/mentor_arjun.jpg</avatar>
+    <instagram>https://instagram.com/aspirebridgeacademy</instagram>
+  </tutor>
+
+  <tutor id="ananya-bhatia">
+    <name>Ananya Bhatia</name>
+    <role>PTE Academic &amp; GRE Verbal Mentor</role>
+    <exams>Other, TOEFL</exams>
+    <qualification>M.A. Applied Linguistics · Pearson Certified Trainer</qualification>
+    <experience>9 years verbal reasoning &amp; computer-scored exam coaching</experience>
+    <bio>Ananya leads our modular PTE Academic and GRE Verbal sprints. She combines phonetic rhythm training for computer-scored fluency with contextual reading logic for graduate verbal sections.</bio>
+    <specialties>PTE Read Aloud &amp; Essay Structure, GRE Text Completion, Reading Logic</specialties>
+    <avatar>assets/mentor_ananya.jpg</avatar>
+    <instagram>https://instagram.com/aspirebridgeacademy</instagram>
+  </tutor>
+</tutors>

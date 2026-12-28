@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tracks>
+  <!--
+    AspireBridge Academy — Exam Tracks Catalogue
+    To add a new exam (e.g., Duolingo English Test, OET, SAT Verbal, GATE DA):
+    Duplicate any <track> block below, assign a unique id, set <category> to one of
+    IELTS, CELPIP, TOEFL, GATE, or Other (matching filter buttons in tutors.html/demos.html),
+    and save. All pages update automatically with zero rebuild.
+  -->
+  <track id="ielts" featured="true">
+    <code>IELTS</code>
+    <name>IELTS Academic &amp; General Training</name>
+    <category>IELTS</category>
+    <badge>Flagship · 11 Jan 2027 Batch</badge>
+    <summary>Structured 6-week preparation covering Listening, Reading, Writing Tasks 1 &amp; 2, and Speaking with band-descriptor rubric feedback and timed mock evaluations.</summary>
+    <duration>6 Weeks (Group) / Flexible 1:1</duration>
+    <format>Live Online · Small Cohorts (max 10) or Private 1:1</format>
+    <fee_india>₹8,500 Group · ₹800/hr Individual</fee_india>
+    <fee_intl>US$150 Group · US$15/hr Individual</fee_intl>
+    <highlights>Diagnostic baseline assessment, weekly evaluated writing scripts, 1:1 mock speaking interviews, and structured study roadmap.</highlights>
+    <cta_label>Explore IELTS Track</cta_label>
+  </track>
+
+  <track id="celpip" featured="true">
+    <code>CELPIP</code>
+    <name>CELPIP General &amp; LS</name>
+    <category>CELPIP</category>
+    <badge>Canada PR &amp; Citizenship</badge>
+    <summary>Practical, computer-delivered test readiness tailored to Canadian English contexts, workplace correspondence, and natural spoken response pacing across all four tasks.</summary>
+    <duration>5 Weeks (Group) / Flexible 1:1</duration>
+    <format>Live Online · Interactive Timed Drills</format>
+    <fee_india>₹7,500 Group · ₹750/hr Individual</fee_india>
+    <fee_intl>US$135 Group · US$14/hr Individual</fee_intl>
+    <highlights>CLB rubric alignment, email &amp; survey writing templates, voice-recorded speaking critiques, and real-time computer interface familiarity.</highlights>
+    <cta_label>Explore CELPIP Track</cta_label>
+  </track>
+
+  <track id="toefl" featured="true">
+    <code>TOEFL</code>
+    <name>TOEFL iBT Academic</name>
+    <category>TOEFL</category>
+    <badge>University Admissions</badge>
+    <summary>Targeted preparation for integrated Listening-Reading-Speaking-Writing tasks, academic note-taking strategies, and concise Academic Discussion responses.</summary>
+    <duration>6 Weeks (Group) / Flexible 1:1</duration>
+    <format>Live Online · Academic Workshop Format</format>
+    <fee_india>₹9,000 Group · ₹850/hr Individual</fee_india>
+    <fee_intl>US$160 Group · US$16/hr Individual</fee_intl>
+    <highlights>Note-taking blueprints for university lectures, integrated synthesis coaching, rubric-aligned speaking timers, and 2 full-length mock reviews.</highlights>
+    <cta_label>Explore TOEFL Track</cta_label>
+  </track>
+
+  <track id="gate" featured="true">
+    <code>GATE</code>
+    <name>GATE (CS / EC Engineering)</name>
+    <category>GATE</category>
+    <badge>Postgraduate &amp; PSU Prep</badge>
+    <summary>Concept-first engineering preparation for Computer Science (CS) and Electronics &amp; Communication (EC), balancing core fundamentals, PYQ analysis, and General Aptitude.</summary>
+    <duration>16 Weeks · Modular Phase Blocks</duration>
+    <format>Live Online · Concept Labs + Problem Clinics</format>
+    <fee_india>₹14,500 Complete · ₹950/hr 1:1 Doubt Clinic</fee_india>
+    <fee_intl>US$240 Complete · US$18/hr 1:1 Doubt Clinic</fee_intl>
+    <highlights>Chapter-wise previous year question breakdowns, numerical answer accuracy drills, General Aptitude mastery, and bi-weekly error-log reviews.</highlights>
+    <cta_label>Explore GATE Track</cta_label>
+  </track>
+
+  <track id="other-pte-gre" featured="true">
+    <code>OTHER</code>
+    <name>PTE Academic &amp; GRE Verbal</name>
+    <category>Other</category>
+    <badge>Extensible Modular Track</badge>
+    <summary>Flexible skill modules for PTE Academic automated-scoring fluency and GRE Verbal Reasoning, text completion, and analytical writing foundations.</summary>
+    <duration>4 Weeks Modular · Custom Plan</duration>
+    <format>Live Online · Focused Skill Sprints</format>
+    <fee_india>₹7,000 Module · ₹800/hr Individual</fee_india>
+    <fee_intl>US$125 Module · US$15/hr Individual</fee_intl>
+    <highlights>Custom diagnostic intake, pronunciation and pacing drills for PTE, vocabulary-in-context strategies for GRE, and adaptable weekly checkpoints.</highlights>
+    <cta_label>Explore PTE / GRE</cta_label>
+  </track>
+</tracks>

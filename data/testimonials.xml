@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testimonials>
+  <!--
+    AspireBridge Academy — Student Testimonials
+    Link every review to a mentor using tutor_id matching tutors.xml.
+    Keep tone grounded and authentic: describe individual preparation progress,
+    never imply guaranteed scores for future learners.
+  -->
+  <testimonial id="rev-1" tutor_id="kavita-deshmukh" featured="true">
+    <student_name>Priya Menon</student_name>
+    <location>Bengaluru, India</location>
+    <exam>IELTS</exam>
+    <score_before>Band 6.5</score_before>
+    <score_after>Band 8.0</score_after>
+    <date>November 2026</date>
+    <quote>Kavita ma'am's line-by-line feedback on my Writing Task 2 essays completely changed how I organised arguments. Instead of chasing complex vocabulary, I learned to meet every band descriptor clearly and calmly.</quote>
+  </testimonial>
+
+  <testimonial id="rev-2" tutor_id="rohan-kulkarni" featured="true">
+    <student_name>Harpreet Singh Gill</student_name>
+    <location>Toronto, Canada (Online)</location>
+    <exam>CELPIP</exam>
+    <score_before>CLB 7</score_before>
+    <score_after>CLB 9</score_after>
+    <date>October 2026</date>
+    <quote>Working full time left very little room for guesswork. Rohan's 5-week CELPIP plan gave me practical email frameworks and timed speaking drills that felt natural rather than robotic on test day.</quote>
+  </testimonial>
+
+  <testimonial id="rev-3" tutor_id="meera-nair" featured="true">
+    <student_name>Siddharth Rao</student_name>
+    <location>Hyderabad, India</location>
+    <exam>TOEFL</exam>
+    <score_before>88 / 120</score_before>
+    <score_after>106 / 120</score_after>
+    <date>September 2026</date>
+    <quote>I struggled most with integrated speaking and lecture notes. Meera's shorthand note-taking grid turned overwhelming 4-minute recordings into manageable bullet points I could actually speak from.</quote>
+  </testimonial>
+
+  <testimonial id="rev-4" tutor_id="arjun-subramanian" featured="true">
+    <student_name>Neha Verma</student_name>
+    <location>Pune, India</location>
+    <exam>GATE</exam>
+    <score_before>44.5 Marks (Mock)</score_before>
+    <score_after>68.2 Marks · AIR Top 8%</score_after>
+    <date>March 2026</date>
+    <quote>Dr. Arjun never rushed past fundamentals. Keeping the weekly error log he introduced cut my silly numerical mistakes in half and made revision in the final month far less stressful.</quote>
+  </testimonial>
+
+  <testimonial id="rev-5" tutor_id="kavita-deshmukh" featured="false">
+    <student_name>Aisha Al-Mansoor</student_name>
+    <location>Dubai, UAE</location>
+    <exam>IELTS</exam>
+    <score_before>Band 6.0 (Writing)</score_before>
+    <score_after>Band 7.5 (Writing)</score_after>
+    <date>October 2026</date>
+    <quote>The 1:1 sessions fit smoothly across time zones. What stood out most was the supportive tone—my mock feedback was honest about weak spots while always giving clear steps to fix them.</quote>
+  </testimonial>
+
+  <testimonial id="rev-6" tutor_id="ananya-bhatia" featured="true">
+    <student_name>Karthik Iyer</student_name>
+    <location>Chennai, India</location>
+    <exam>Other</exam>
+    <score_before>PTE 58 Overall</score_before>
+    <score_after>PTE 76 Overall</score_after>
+    <date>August 2026</date>
+    <quote>Ananya pinpointed exact pacing issues in my Read Aloud and Summarize Spoken Text tasks within the very first week. The 4-week sprint was focused, structured, and easy to follow alongside work.</quote>
+  </testimonial>
+
+  <testimonial id="rev-7" tutor_id="rohan-kulkarni" featured="false">
+    <student_name>Divya Krishnan</student_name>
+    <location>Kochi, India</location>
+    <exam>CELPIP</exam>
+    <score_before>CLB 8</score_before>
+    <score_after>CLB 10</score_after>
+    <date>December 2026</date>
+    <quote>I had stalled at CLB 8 twice before joining AspireBridge. Having my speaking recordings reviewed with timestamped notes showed me exactly where my tone and transitions could sharpen.</quote>
+  </testimonial>
+
+  <testimonial id="rev-8" tutor_id="arjun-subramanian" featured="false">
+    <student_name>Vikramaditya Joshi</student_name>
+    <location>Jaipur, India</location>
+    <exam>GATE</exam>
+    <score_before>38.0 Marks (First Attempt)</score_before>
+    <score_after>61.5 Marks (GATE EC)</score_after>
+    <date>March 2026</date>
+    <quote>The modular structure allowed me to focus heavily on Signals &amp; Systems and General Aptitude without repeating topics I already knew well. Thorough, respectful, and genuinely academic.</quote>
+  </testimonial>
+</testimonials>

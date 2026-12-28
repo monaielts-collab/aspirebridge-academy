@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Replace domain with your live Cloudflare Pages / custom domain
+Sitemap: https://aspirebridgeacademy.example/sitemap.xml

@@ -1,0 +1,25 @@
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local environment & secrets (never commit keys)
+.env
+.env.*
+*.local
+
+# Logs & temporary files
+*.log
+tmp/
+temp/
+
+# Future packaging / tooling artifacts
+node_modules/
+dist/
+.wrangler/

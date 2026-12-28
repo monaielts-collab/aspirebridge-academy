@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<offers>
+  <!--
+    AspireBridge Academy — Launch Banner, Promo Codes & Referral Rewards
+    Edit the text below to update the announcement bar and referral card
+    across the entire site instantly.
+  -->
+  <announcement active="true">
+    <label>New Cohort</label>
+    <message>Admissions Open for 11 January 2027 Batch — FREE 20-Min Assessment</message>
+    <promo_code>BRIDGE2027</promo_code>
+    <promo_summary>Use code BRIDGE2027 for ₹500 (or US$10) off your first group batch enrollment before 10 Jan 2027.</promo_summary>
+    <cta_text>Book Free Assessment</cta_text>
+  </announcement>
+
+  <referral>
+    <code_prefix>REFER</code_prefix>
+    <default_code>BRIDGE500</default_code>
+    <headline>Share AspireBridge, Earn Study Credit</headline>
+    <description>Refer a friend or classmate using your personal link. When they enrol in any full cohort, both of you receive ₹500 (or US$10) off your next track or private feedback session.</description>
+    <student_benefit>₹500 / US$10 tuition credit</student_benefit>
+    <friend_benefit>₹500 / US$10 launch welcome credit</friend_benefit>
+    <terms>Valid once per referred learner upon confirmed cohort registration. Credits apply to programme fees and cannot be redeemed as cash.</terms>
+  </referral>
+
+  <promos>
+    <promo id="launch-batch">
+      <code>BRIDGE2027</code>
+      <title>11 January 2027 Launch Batch Privilege</title>
+      <discount_india>₹500 off</discount_india>
+      <discount_intl>US$10 off</discount_intl>
+      <expiry>10 January 2027</expiry>
+      <note>Applies to IELTS, CELPIP, TOEFL iBT, and GATE group cohorts.</note>
+    </promo>
+    <promo id="bundle-prep">
+      <code>MULTITRACK</code>
+      <title>Dual-Exam &amp; Alumni Progression</title>
+      <discount_india>10% off 2nd track</discount_india>
+      <discount_intl>10% off 2nd track</discount_intl>
+      <expiry>Ongoing</expiry>
+      <note>Available to learners adding a second skill module or progressing from IELTS to PTE/GRE.</note>
+    </promo>
+  </promos>
+</offers>

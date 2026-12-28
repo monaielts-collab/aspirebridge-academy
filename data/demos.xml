@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<demos>
+  <!--
+    AspireBridge Academy — Free Demo Lectures Library
+    Replace each DEMO_* placeholder in <youtube_id> with your real 11-character
+    YouTube video ID (e.g., from youtube.com/watch?v=ABC123xyz00 -> ABC123xyz00).
+    While a DEMO_* ID is present, clicking the video facade displays a clean
+    in-card sample preview note so visitors never encounter a broken iframe.
+  -->
+  <demo id="demo-ielts-writing" tutor_id="kavita-deshmukh" featured="true">
+    <exam>IELTS</exam>
+    <topic>Writing Task 2</topic>
+    <title>IELTS Writing Task 2: Structuring Clear Body Paragraphs Without Memorised Templates</title>
+    <duration>18:42</duration>
+    <youtube_id>DEMO_IELTS_WT2</youtube_id>
+    <description>Walk through a real opinion essay prompt using the four band descriptors: Task Response, Coherence &amp; Cohesion, Lexical Resource, and Grammatical Range.</description>
+    <thumbnail>assets/hero_academy.jpg</thumbnail>
+  </demo>
+
+  <demo id="demo-celpip-speaking" tutor_id="rohan-kulkarni" featured="true">
+    <exam>CELPIP</exam>
+    <topic>Speaking &amp; Email Tone</topic>
+    <title>CELPIP Speaking Task 1 &amp; 5: Natural Pacing and Tone Under the 60-Second Timer</title>
+    <duration>14:15</duration>
+    <youtube_id>DEMO_CELPIP_SPK</youtube_id>
+    <description>Practical opening, comparison, and wrap-up strategies tailored to Canadian everyday scenarios—plus common pitfalls that keep candidates stuck at CLB 7–8.</description>
+    <thumbnail>assets/mentor_rohan.jpg</thumbnail>
+  </demo>
+
+  <demo id="demo-toefl-integrated" tutor_id="meera-nair" featured="true">
+    <exam>TOEFL</exam>
+    <topic>Integrated Synthesis</topic>
+    <title>TOEFL iBT Academic Discussion &amp; Integrated Note-Taking Blueprint</title>
+    <duration>16:28</duration>
+    <youtube_id>DEMO_TOEFL_INT</youtube_id>
+    <description>Learn a two-column shorthand matrix to capture reading claims alongside lecture counterpoints so your written and spoken syntheses stay accurate and concise.</description>
+    <thumbnail>assets/mentor_meera.jpg</thumbnail>
+  </demo>
+
+  <demo id="demo-gate-pyq" tutor_id="arjun-subramanian" featured="true">
+    <exam>GATE</exam>
+    <topic>Problem Solving &amp; PYQs</topic>
+    <title>GATE CS / EC: Decoding Previous-Year Questions &amp; Building an Error Log</title>
+    <duration>22:05</duration>
+    <youtube_id>DEMO_GATE_PYQ</youtube_id>
+    <description>Step-by-step walkthrough of high-weightage conceptual traps, unit-check habits for Numerical Answer Type questions, and a repeatable revision cycle.</description>
+    <thumbnail>assets/mentor_arjun.jpg</thumbnail>
+  </demo>
+
+  <demo id="demo-other-pte-gre" tutor_id="ananya-bhatia" featured="false">
+    <exam>Other</exam>
+    <topic>PTE &amp; GRE Verbal</topic>
+    <title>PTE Fluency Rhythm &amp; GRE Text Completion Context Signals</title>
+    <duration>15:10</duration>
+    <youtube_id>DEMO_PTE_GRE</youtube_id>
+    <description>See how phrasing groups improve automated pronunciation scores in PTE Academic and how contrast cues simplify multi-blank GRE Verbal questions.</description>
+    <thumbnail>assets/mentor_ananya.jpg</thumbnail>
+  </demo>
+</demos>
