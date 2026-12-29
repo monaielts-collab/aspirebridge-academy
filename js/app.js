@@ -12,7 +12,7 @@
   const CONFIG = {
     // Paste your Web3Forms Access Key from https://web3forms.com/
     // (Also update the hidden <input name="access_key"> values in HTML if changed)
-    web3formsKey: 'YOUR_WEB3FORMS_ACCESS_KEY',
+    web3formsKey: 'c43008d9-5569-4ab0-9718-6c045ab28b60',
     web3formsEndpoint: 'https://api.web3forms.com/submit',
     academyEmail: 'admissions@aspirebridgeacademy.example',
     whatsappUrl: 'https://wa.me/910000000000?text=Hello%20AspireBridge%20Academy%2C%20I%20would%20like%20to%20book%20a%20Free%2020-Min%20Assessment.'
